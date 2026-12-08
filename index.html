@@ -1,51 +1,80 @@
-<html>
+<!DOCTYPE html>
+<html data-bs-theme="light" lang="en">
+
 <head>
-<style>
-body {
-    background: lightgreen;
-    font-family: Verdana;
-}  
-#content {
-    background: lightyellow;
-    min-width: 200px;
-    max-width: 500px;
-    padding: 50px;
-    margin: auto;
-    margin-top: -50px;
-    line-height: 150%;
-}
-h1 {
-    letter-spacing: 2px;
-    font-size: 16px;
-    text-align: center;
-}
-h2 {
-    font-size: 14px;
-    text-align: center;
-}
-h3 {
-    font-size: 12px;
-}
-</style>
-</head>    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Home - Brand</title>
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic&amp;display=swap">
+    <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
+</head>
+
 <body>
-    <div id="content">
-        <h1>Kellis Cofer</h1>
-        <h2>Freshman in Greenville, South Carolina</h2>
-        
-         <p>I am a freshman at Bob Jones University studying Communication with a minor in 
-            French I work at the press distribution center.</p>
-         <p>
-            I attend Morningside Baptist Church in Greenville, SC. My favorite website is  
-            <a href="https://7brew.com/">here</a>, and you can email me  
-            <a href="mailto:kcofe104@students.bju.edu">here</a>.
-         </p> 
-         <p>
-            I enjoy long walks and taking care of my plants.
-         </p>
-        <h3>EDUCATION</h3>
-        Communication<br />
-        Bob Jones University
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container"><a class="navbar-brand" href="index.html">Kellis Cofer</a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about.html">About us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact.html">Contact us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/post.html">Blog Post</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="masthead" style="background-image:url('assets/img/home-bg.jpg');">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-10 col-lg-8 position-relative mx-auto">
+                    <div class="site-heading">
+                        <h1>Kellis's Music Blog</h1><span class="subheading">A Collection of Fine Arts, Pop Culture, and everything in between</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-10 col-lg-8">
+                <div class="post-preview"><a href="#">
+                        <h2 class="post-title">Orchestral Christmas Classics: Leroy Anderson</h2>
+                    </a></div>
+                <hr>
+                <div class="post-preview"><a href="#">
+                        <h2 class="post-title">The Art of "Covers"</h2>
+                    </a></div>
+                <hr>
+                <div class="post-preview"><a href="#">
+                        <h2 class="post-title">How music has affected politics: A timeline</h2>
+                    </a></div>
+                <hr>
+                <div class="post-preview"><a href="#">
+                        <h2 class="post-title">Spotify Wrapped: A look into the hottest social media trend</h2>
+                    </a></div>
+                <hr>
+                <div class="clearfix"><button class="btn btn-primary float-end" type="button">Older Posts&nbsp;⇒</button></div>
+            </div>
+        </div>
     </div>
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-10 col-lg-8 mx-auto">
+                    <ul class="list-inline text-center">
+                        <li class="list-inline-item"><span class="fa-stack fa-lg"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-twitter fa-stack-1x fa-inverse"></i></span></li>
+                        <li class="list-inline-item"><span class="fa-stack fa-lg"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-facebook fa-stack-1x fa-inverse"></i></span></li>
+                        <li class="list-inline-item"><span class="fa-stack fa-lg"><i class="fa fa-circle fa-stack-2x"></i><i class="fa fa-github fa-stack-1x fa-inverse"></i></span></li>
+                    </ul>
+                    <p class="text-muted copyright">Copyright&nbsp;© Kellis Cofer 2026</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
+    <script src="assets/js/clean-blog.js"></script>
 </body>
+
 </html>
